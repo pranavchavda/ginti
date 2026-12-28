@@ -1,0 +1,7 @@
+.godot/
+*.import.bak
+
+# private: family recording and full transcripts
+research/*.aac
+research/transcript-*
+research/FACTS.md
